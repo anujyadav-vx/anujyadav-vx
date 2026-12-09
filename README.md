@@ -37,7 +37,7 @@ I build FullStack Web Applications & GenAI-powered features.<br>
 
 A Full-Stack E-commerce platform with product search and filtering, cart, checkout, order history, REST APIs and JWT authentication.
 
-`React.js` `Node.js` `Express.js` `MongoDB` · [Github](https://github.com/anujyadav-vx/styleora) · [LIVE](https://styleora-lemon.vercel.app/)
+`React.js` `Node.js` `Express.js` `MongoDB` · [Github](https://github.com/anujyadav-vx/styleora) · [Live](https://styleora-lemon.vercel.app/)
 
 </div>
 

@@ -35,7 +35,7 @@ I build FullStack Web Applications & GenAI-powered features.<br>
 
 **🛍️ StyleOra** · MERN Stack · E-Commerce
 
-A Full-Stack E-commerce platform with product search and filtering, cart, checkout, order history, REST APIs and JWT authentication.
+A MERN Full-Stack E-commerce platform with product search and filtering, cart, checkout, order history, REST APIs and JWT authentication.
 
 `React.js` `Node.js` `Express.js` `MongoDB` · [Github](https://github.com/anujyadav-vx/styleora) · [Live](https://styleora-lemon.vercel.app/)
 

@@ -26,6 +26,7 @@ I build FullStack Web Applications & GenAI-powered features.<br>
 | 🗄️ **Database** | MongoDB · MySQL |
 | 🤖 **GenAI** | OpenAI API · Prompt Engineering · LLM Integration · SSE |
 | 🛠️ **Tools** | Git · GitHub · VS Code · Postman |
+| 📰**CMS** | AEM :-  Template Development · Component Authoring ·  Page Management · Content Publishing |
 
 </div>
 
